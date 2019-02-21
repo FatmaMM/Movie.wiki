@@ -1,1 +1,1 @@
-![Alt text](Movie/Screenshot_20190221-144708.png)
+![Alt text](/Screenshot_20190221-144708.png)
